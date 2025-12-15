@@ -1,0 +1,11 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar"
+    ],
+    "java.import.gradle.enabled": true,
+    "java.import.m2.enabled": true,
+    "java.import.maven.enabled": true
+
+}
